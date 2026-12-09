@@ -5,11 +5,14 @@
 </strong></h3>
 
 <div id="badges" align="center">
+  <a href="https://notes.mirzahiday.at">
+    <img src="https://img.shields.io/badge/notes-mirzahiday.at-161616?style=flat-square&logo=obsidian&logoColor=be95ff" alt="Notes Badge"/>
+  </a>
   <a href="http://linkedin.com/in/mirzahidayat">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
   <a href="https://www.instagram.com/miruuuza/">
-    <img src="https://img.shields.io/badge/Instagram-cd486b?style=flat-square&logo=youtube&logoColor=white" alt="Youtube Badge"/>
+    <img src="https://img.shields.io/badge/Instagram-cd486b?style=flat-square&logo=instagram&logoColor=white" alt="Instagram Badge"/>
   </a>
   <a href="https://x.com/miruuuza">
     <img src="https://img.shields.io/badge/Twitter-blue?style=flat-square&logo=twitter&logoColor=white" alt="Twitter Badge"/>
@@ -21,30 +24,47 @@
 
 ---
 
-### About me
+### hi, i'm mirza (miru)
 
-The name's mirza (short, miru) and I am a graduated CS student from le University of Nottingham Malaysia. Currently a **software engineer team lead** building on **[IoTWatt](https://iotwatt.io)** @ **Saturn Pyro Sdn. Bhd.**, and a **mobile app developer**, various projects @ **Alevate Solutions**. Learn more about me here: https://mirzahiday.at
+> _learning in public. physics, software, and whichever rabbit hole i fell into this week._
 
-<div align="center">
-Check out my rice: <br>
-<a href="https://ibb.co/nD7cFm3"><img src="https://i.ibb.co/p3fzSwW/241215-16h09m42s-screenshot.png" alt="241215-16h09m42s-screenshot" border="0"></a><br>
-moree deeets here: https://github.com/ybmirz/dotfiles <br>
-</div><br>
+I'm obsessed with learning, and with keeping up with a technical world that refuses to slow down. Most of what I build is a way to learn faster or to understand something properly.
 
-- 🔭 I’m currently working on **various projects** as software engineer, employed at an IoT company based in Malaysia, with other side projects - most notably [Kota](https://thekota.app) and [OtakOtak.ai!](https://otakotak.ai); riding the humungous waves of llm development, I've been intrigued in the idea of providing the same value consultants and analysts provide for big enterprise, to the smaller underserved SMEs. Generally, I believe the beginning of improvement is to measure - the same for businesses, they can grow better when they can (and know how to) measure.
-- One of my proudest work is on **Nott-A-Student** under **[UNM's Computer Science Society](https://github.com/UoN-Computer-Science-Society)**. Running the society with various society projects, and utilising it as a platform to get juniors started in their developer journey. (I ran it like it's my startup :D). It gave me an introduction to team building, leadership and everything extra - the pain and sweat of execution from idea.
-- 🌱 I’m currently learning **Go**, and **React Native**, but I've been a generalist to all sorts of technologies, from the web to machine learning - since I'm just so enthusiastic at the idea that we made intelligence (or atleast a form of it) from sand. Aspiring to work on a quantum computer, but going to stick with quantum algorithms development and research for now 🤓
-- 📫 How to reach me: <a href="https://discord.com/channels/@574558925224017920"> <img src="https://img.shields.io/badge/Discord-7289da?style=flat-square&logo=discord&logoColor=white" alt="Discord Badge"/>
-  </a> `xenonial` or <a href="http://linkedin.com/in/mirzahidayat">
-  <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a> or <a href="mailto:ybmirz.freelance@gmail.com?subject=[GitHub Reference] Hey there!">
-  <img src="https://img.shields.io/badge/e-mail-blue?style=flat-square&logo=mail&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
+- 🛰️ **By day**, I lead engineering on **[IoTWatt](https://iotwatt.io)**, an energy-management platform at **Saturn Pyro Sdn. Bhd.**: systems, data and the team that ships them.
+- ⚛️ **By night**, I'm doing a **Master's in Physics at ITB**. My thesis treats fibre delay lines as *queues* for building photonic graph states with a single quantum emitter.
+- 🤖 **In between**, I build my own tools: an AI **software factory** that turns scoped issues into reviewed PRs, a knowledge graph that gives coding agents cross-repo context, **Brain** (my self-hosted second brain), and plugins for **LearnHarness**, my study app.
+- 📚 **I write about what I read.** My own takes on articles, newsletters, books and research papers, plus longer posts on building and studying, live on **[notes.mirzahiday.at](https://notes.mirzahiday.at)**.
+- ☕ Somewhere in the background, a small coffee roastery called **KNNO** is still brewing.
+
+#### ✍️ Latest writing
+
+<!--START_SECTION:writing-->
+- [IoTWatt, year two](https://notes.mirzahiday.at/Writing/IoTWatt,-year-two) · 9 Dec 2026
+<!--END_SECTION:writing-->
+
+<sub>Everything else: <a href="https://notes.mirzahiday.at/Writing">all posts</a> · <a href="https://notes.mirzahiday.at">digital garden</a> · <a href="https://notes.mirzahiday.at/index.xml">RSS</a></sub>
+
+#### 🔭 Rabbit holes right now
+
+`photonic graph states` · `quantum emitters & delay lines` · `agentic engineering` · `knowledge graphs for codebases` · `self-hosting everything` · `learning science` · `dostoyevsky & kafka`
 
 ---
 
-<!--START_SECTION:waka-->
+#### ⏱️ What I've been up to this week
+
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=xeno&api_domain=wakapi.dev&bg_color=1A202C&title_color=2F855A&icon_color=2F855A&text_color=ffffff&custom_title=Wakapi%20Week%20Stats&layout=compact"/>
+  <a href="https://notes.mirzahiday.at">
+    <img src="https://brain.mirzahiday.at/public/activity.svg" alt="What I've been up to: hours per day by category, from ActivityWatch across my machines" width="820"/>
+  </a>
+  <br/>
+  <sub>Live from <a href="https://activitywatch.net">ActivityWatch</a> on my Arch PC and MacBook, refreshed every 30 minutes. Categories only, never window titles.</sub>
 </div>
-<!--END_SECTION:waka-->
+
+---
+
+<div align="center">
+My rice is all <b>Oxocarbon</b> now: <a href="https://github.com/ybmirz/dotfiles">ybmirz/dotfiles</a><br/>
+<a href="https://ibb.co/nD7cFm3"><img src="https://i.ibb.co/p3fzSwW/241215-16h09m42s-screenshot.png" alt="desktop screenshot" border="0" width="640"></a>
+</div><br>
+
+📫 Always down for a thoughtful chat (bonus points for playing devil's advocate): <a href="https://discord.com/channels/@574558925224017920"><img src="https://img.shields.io/badge/Discord-7289da?style=flat-square&logo=discord&logoColor=white" alt="Discord Badge"/></a> `xenonial` · <a href="http://linkedin.com/in/mirzahidayat"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a> · <a href="mailto:ybmirz.freelance@gmail.com?subject=[GitHub Reference] Hey there!"><img src="https://img.shields.io/badge/e-mail-blue?style=flat-square&logo=gmail&logoColor=white" alt="E-mail Badge"/></a>
